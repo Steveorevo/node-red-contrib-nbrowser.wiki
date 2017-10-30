@@ -1,3 +1,1 @@
-Examples coming soon. You can view a simple example flow of using nbrowser in conjunction with the credentials node to login to a WordPress' admin dashboard, use the HTML parsing node to isolate the .update-count element, and return the results to the debug window here: [https://github.com/Steveorevo/node-red-contrib-credentials](https://github.com/Steveorevo/node-red-contrib-credentials)
-
-![](https://raw.githubusercontent.com/Steveorevo/node-red-contrib-credentials/master/credentials/demo/wp.jpg)
+ 
